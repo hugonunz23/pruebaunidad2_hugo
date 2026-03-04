@@ -35,3 +35,4 @@ C:\Users\lazof\Desktop\Uni\4.POO\UNIDAD II\PRUEBA I\PRUEBA1_HUGO_NUÑEZ_UNIDAD I
 C:\Users\lazof\Desktop\Uni\4.POO\UNIDAD II\PRUEBA I\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\lazof\Desktop\Uni\4.POO\UNIDAD II\PRUEBA I\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\lazof\Desktop\Uni\4.POO\UNIDAD II\PRUEBA I\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\lazof\Desktop\Uni\4.POO\UNIDAD II\PRUEBA I\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\PRUEBA1_HUGO_NUÑEZ_UNIDAD II\obj\Debug\net10.0\PRUEBA1_HUGO_NUÑEZ_UNIDAD II.sourcelink.json

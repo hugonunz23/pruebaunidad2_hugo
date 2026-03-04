@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PRUEBA1_HUGO_NUÑEZ_UNIDAD II")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5903ae57c5544b621325308edf553defa123aa6f")]
 [assembly: System.Reflection.AssemblyProductAttribute("PRUEBA1_HUGO_NUÑEZ_UNIDAD II")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PRUEBA1_HUGO_NUÑEZ_UNIDAD II")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

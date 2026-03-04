@@ -1,17 +1,9 @@
 {
-  "openapi": "3.1.1",
+  "openapi": "3.0.4",
   "info": {
-    "title": "PRUEBA1_HUGO_NUÑEZ_UNIDAD II | v1",
-    "version": "1.0.0"
+    "title": "PRUEBA1_HUGO_NUÑEZ_UNIDAD II",
+    "version": "1.0"
   },
-  "servers": [
-    {
-      "url": "https://localhost:7277"
-    },
-    {
-      "url": "http://localhost:5157"
-    }
-  ],
   "paths": {
     "/api/PacientesController/ListarPacientes": {
       "get": {
@@ -36,11 +28,7 @@
             "in": "path",
             "required": true,
             "schema": {
-              "pattern": "^-?(?:0|[1-9]\\d*)$",
-              "type": [
-                "integer",
-                "string"
-              ],
+              "type": "integer",
               "format": "int32"
             }
           }
@@ -74,8 +62,7 @@
                 "$ref": "#/components/schemas/Paciente"
               }
             }
-          },
-          "required": true
+          }
         },
         "responses": {
           "200": {
@@ -106,8 +93,7 @@
                 "$ref": "#/components/schemas/Paciente"
               }
             }
-          },
-          "required": true
+          }
         },
         "responses": {
           "200": {
@@ -127,11 +113,7 @@
             "in": "path",
             "required": true,
             "schema": {
-              "pattern": "^-?(?:0|[1-9]\\d*)$",
-              "type": [
-                "integer",
-                "string"
-              ],
+              "type": "integer",
               "format": "int32"
             }
           }
@@ -186,33 +168,38 @@
   "components": {
     "schemas": {
       "Paciente": {
+        "required": [
+          "nombreCompleto",
+          "numeroIdentidad",
+          "telefono"
+        ],
         "type": "object",
         "properties": {
           "id": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
+            "type": "integer",
             "format": "int32"
           },
           "nombreCompleto": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "numeroIdentidad": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "fechaNacimiento": {
             "type": "string",
             "format": "date-time"
           },
           "telefono": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "activo": {
             "type": "boolean"
           }
-        }
+        },
+        "additionalProperties": false
       },
       "WeatherForecast": {
         "type": "object",
@@ -222,28 +209,20 @@
             "format": "date"
           },
           "temperatureC": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
+            "type": "integer",
             "format": "int32"
           },
           "temperatureF": {
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
-            "format": "int32"
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
           },
           "summary": {
-            "type": [
-              "null",
-              "string"
-            ]
+            "type": "string",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       }
     }
   },

@@ -53,7 +53,7 @@ namespace PRUEBA_UNI2_HUGO_NUÑEZ.Features.Pacientes
         }
 
         //id
-        public Paciente ObtenerPacientePorId(int id)
+        public Paciente? ObtenerPacientePorId(int id)
         {
             return pacientes.FirstOrDefault(x => x.Id == id);
         }
